@@ -2,9 +2,9 @@
 
 Solo operator. I build small tools that do one thing, run anywhere, and phone nobody.
 
-**Search all 338 repos on one page: [0xelitesystem.github.io](https://0xelitesystem.github.io/)**
+**Search all 403 repos on one page: [0xelitesystem.github.io](https://0xelitesystem.github.io/)**
 
-**Hub:** [elitesystem.ai](https://elitesystem.ai)  -  **AI/dev channel & Podcast:** [@SalmanAhsan](https://www.youtube.com/@SalmanAhsan)
+**Hub:** [elitesystem.ai](https://elitesystem.ai) | **AI/dev channel and podcast:** [@SalmanAhsan](https://www.youtube.com/@SalmanAhsan)
 
 ## What's in this account
 
@@ -18,14 +18,14 @@ Solo operator. I build small tools that do one thing, run anywhere, and phone no
 | [rulediff](https://github.com/0xelitesystem/rulediff) | Did it actually follow your CLAUDE.md? |
 | [agent-spend-retrospective](https://github.com/0xelitesystem/agent-spend-retrospective) | Where did the tokens and money go? |
 
-**181 single-file browser tools.** One HTML file each. Inline CSS and JS, no frameworks, no CDN, no analytics, no build step. Every tool has a live demo at `0xelitesystem.github.io/<repo>`. Start with [jwt-verify-in-browser](https://github.com/0xelitesystem/jwt-verify-in-browser), [csv-to-anything](https://github.com/0xelitesystem/csv-to-anything), or [og-card-from-text](https://github.com/0xelitesystem/og-card-from-text).
+**237 browser tools.** Nearly all are a single HTML file with inline CSS and JS: no frameworks, no CDN, no analytics, no build step. Every one has a live page at `0xelitesystem.github.io/<repo>`. Start with [jwt-verify-in-browser](https://github.com/0xelitesystem/jwt-verify-in-browser), [csv-to-anything](https://github.com/0xelitesystem/csv-to-anything), or [og-card-from-text](https://github.com/0xelitesystem/og-card-from-text).
 
-**157 plain-language references.** Short, factual, self-contained explainers on security, AI/LLM practice, SEO, indie operations, and market literacy. Written to be cited, not skimmed. Start with [incident-runbook-skeletons](https://github.com/0xelitesystem/incident-runbook-skeletons) or [prompt-injection-defense-reference](https://github.com/0xelitesystem/prompt-injection-defense-reference).
+**166 references, templates and command-line tools.** Mostly short, factual, self-contained explainers on security, AI/LLM practice, SEO, indie operations, and market literacy. Written to be cited, not skimmed. Start with [incident-runbook-skeletons](https://github.com/0xelitesystem/incident-runbook-skeletons) or [prompt-injection-defense-reference](https://github.com/0xelitesystem/prompt-injection-defense-reference).
 
 ## The rules these repos follow
 
 - Zero runtime dependencies wherever possible. A tool you can read in one sitting is a tool you can trust.
-- Everything runs locally. No tracking, no signup, no key leaves your machine.
+- Most run entirely on your machine, with no tracking and no signup. The few that need an outside service say so in their README.
 - MIT licensed, all of it.
 - Real claims only. If a README says the tool does X, the code does X.
 
