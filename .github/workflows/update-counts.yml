@@ -1,0 +1,43 @@
+name: Update repo counts
+
+on:
+  schedule:
+    - cron: "43 6 * * 2"   # weekly, Tuesdays 06:43 UTC, the day after the catalog update
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Copy the counts from the public catalog into README.md
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/0xelitesystem/0xelitesystem.github.io/main/catalog.json -o "$RUNNER_TEMP/catalog.json"
+          TOTAL=$(jq length "$RUNNER_TEMP/catalog.json")
+          TOOLS=$(jq '[.[] | select(.t=="tool")] | length' "$RUNNER_TEMP/catalog.json")
+          REFS=$((TOTAL - TOOLS))
+          # Refuse a suspiciously small result rather than publish a wrong number.
+          if [ "$TOTAL" -lt 100 ] || [ "$TOOLS" -lt 50 ] || [ "$REFS" -lt 50 ]; then echo "counts look wrong: $TOTAL / $TOOLS / $REFS"; exit 1; fi
+          sed -i \
+            -e "s|Search all [0-9]\+ repos on one page|Search all ${TOTAL} repos on one page|" \
+            -e "s|^\*\*[0-9]\+ browser tools\.\*\*|**${TOOLS} browser tools.**|" \
+            -e "s|^\*\*[0-9]\+ references, templates and command-line tools\.\*\*|**${REFS} references, templates and command-line tools.**|" \
+            README.md
+          # Fail loudly if the README was reworded and a pattern no longer matches.
+          grep -qF "Search all ${TOTAL} repos on one page" README.md
+          grep -qF "**${TOOLS} browser tools.**" README.md
+          grep -qF "**${REFS} references, templates and command-line tools.**" README.md
+          echo "synced to ${TOTAL} total / ${TOOLS} tools / ${REFS} refs"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "0xelitesystem"
+          git config user.email "113920829+0xelitesystem@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || { git commit -m "Update the repo counts from the live catalog"; git push; }
