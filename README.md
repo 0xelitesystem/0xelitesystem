@@ -2,7 +2,7 @@
 
 Solo operator. I build small tools that do one thing, run anywhere, and phone nobody.
 
-**Search all 403 repos on one page: [0xelitesystem.github.io](https://0xelitesystem.github.io/)**
+**Search all 404 repos on one page: [0xelitesystem.github.io](https://0xelitesystem.github.io/)**
 
 **Hub:** [elitesystem.ai](https://elitesystem.ai) | **AI/dev channel and podcast:** [@SalmanAhsan](https://www.youtube.com/@SalmanAhsan)
 
@@ -18,7 +18,7 @@ Solo operator. I build small tools that do one thing, run anywhere, and phone no
 | [rulediff](https://github.com/0xelitesystem/rulediff) | Did it actually follow your CLAUDE.md? |
 | [agent-spend-retrospective](https://github.com/0xelitesystem/agent-spend-retrospective) | Where did the tokens and money go? |
 
-**237 browser tools.** Nearly all are a single HTML file with inline CSS and JS: no frameworks, no CDN, no analytics, no build step. Every one has a live page at `0xelitesystem.github.io/<repo>`. Start with [jwt-verify-in-browser](https://github.com/0xelitesystem/jwt-verify-in-browser), [csv-to-anything](https://github.com/0xelitesystem/csv-to-anything), or [og-card-from-text](https://github.com/0xelitesystem/og-card-from-text).
+**238 browser tools.** Nearly all are a single HTML file with inline CSS and JS: no frameworks, no CDN, no analytics, no build step. Every one has a live page at `0xelitesystem.github.io/<repo>`. Start with [jwt-verify-in-browser](https://github.com/0xelitesystem/jwt-verify-in-browser), [csv-to-anything](https://github.com/0xelitesystem/csv-to-anything), or [og-card-from-text](https://github.com/0xelitesystem/og-card-from-text).
 
 **166 references, templates and command-line tools.** Mostly short, factual, self-contained explainers on security, AI/LLM practice, SEO, indie operations, and market literacy. Written to be cited, not skimmed. Start with [incident-runbook-skeletons](https://github.com/0xelitesystem/incident-runbook-skeletons) or [prompt-injection-defense-reference](https://github.com/0xelitesystem/prompt-injection-defense-reference).
 
